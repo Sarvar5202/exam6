@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito Sans', sans-serif;
+  color: #3D3D3D;
+  background: #f8f8f8;
+}
+
+@media (min-width: 768px) {
+  body { background: #ffffff; }
+}
+
+input[type='range'] { accent-color: #46A358; }
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  .safe-area-inset-bottom { padding-bottom: env(safe-area-inset-bottom); }
+}
