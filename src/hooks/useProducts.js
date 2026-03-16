@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { getProducts, getProduct } from '../api/products'
+import { getProducts, getProduct, getReviews } from '../api/products'
 
 export function useProducts(params) {
   const [products, setProducts] = useState([])
@@ -40,4 +40,24 @@ export function useProduct(id) {
   }, [id])
 
   return { product, loading, error }
+}
+
+export function useReviews(productId) {
+  const [reviews, setReviews] = useState([])
+  const [loading, setLoading] = useState(true)
+
+  useEffect(() => {
+    if (!productId) return
+    setLoading(true)
+    getReviews(productId)
+      .then((res) => {
+        const data = res.data
+        const list = Array.isArray(data) ? data : (data.reviews || data.data || [])
+        setReviews(list)
+      })
+      .catch(() => setReviews([]))
+      .finally(() => setLoading(false))
+  }, [productId])
+
+  return { reviews, loading }
 }

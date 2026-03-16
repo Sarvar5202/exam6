@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import HeartIcon from '../../assets/icons/heart.svg'
 
 export default function ProductCard({ product }) {
   const [wished, setWished] = useState(false)
@@ -25,7 +26,7 @@ export default function ProductCard({ product }) {
           className="absolute top-2 right-2 w-7 h-7 bg-white rounded-full shadow flex items-center justify-center transition-transform hover:scale-110"
         >
           <img
-            src="/icons/heart.svg"
+            src={HeartIcon}
             alt=""
             width={13}
             height={13}

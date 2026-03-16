@@ -4,6 +4,9 @@ import Sidebar from '../components/home/Sidebar'
 import ProductGrid from '../components/home/ProductGrid'
 import BlogSection from '../components/home/BlogSection'
 import { useProducts } from '../hooks/useProducts'
+import SummerCactusImg from '../assets/images/summer_cactus.png'
+import StylingImg from '../assets/images/styling_much_more.png'
+import SearchIcon from '../assets/icons/search.png'
 
 export default function HomePage() {
   const [category, setCategory] = useState(null)
@@ -27,7 +30,7 @@ export default function HomePage() {
       {}
       <div className="md:hidden px-4 pt-4 pb-2 bg-white">
         <div className="flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-full px-4 py-3">
-          <img src="/icons/search.png" alt="" width={16} height={16} style={{ opacity: 0.4 }} />
+          <img src={SearchIcon} alt="" width={16} height={16} style={{ opacity: 0.4 }} />
           <input
             value={mobileSearch}
             onChange={e => setMobileSearch(e.target.value)}
@@ -57,50 +60,45 @@ export default function HomePage() {
           </div>
         </div>
 
-        {}
         <div className="hidden md:grid grid-cols-2 gap-5 mt-10">
-          {}
-          <div className="rounded-2xl overflow-hidden bg-[#eaf6ed] flex items-center justify-between px-8 py-6 gap-4">
-            <div>
-              <p className="text-xs font-bold text-gray-500 tracking-widest mb-1 uppercase">Summer Sale</p>
-              <h3 className="font-black text-2xl text-gray-800 leading-tight mb-1">
-                SUMMER <span className="text-primary">CACTUS</span><br />&amp; SUCCULENTS
-              </h3>
-              <p className="text-sm text-gray-500 mb-4 max-w-[180px]">
-                We are an online plant shop offering a wide range of cheap and trendy plants.
-              </p>
-              <button className="bg-primary text-white text-xs font-bold px-5 py-2 rounded-full hover:bg-primary-dark transition-colors">
-                Find Now →
-              </button>
-            </div>
+          <div className="rounded-2xl border border-gray-100 bg-white flex items-center overflow-hidden" style={{ minHeight: 220 }}>
             <img
-              src="/images/summer_cactus.png"
+              src={SummerCactusImg}
               alt="Summer Cactus"
               className="object-contain shrink-0"
-              style={{ height: 160, width: 160 }}
+              style={{ height: 200, width: 200 }}
             />
-          </div>
-
-          {}
-          <div className="rounded-2xl overflow-hidden bg-[#f0f9f2] flex items-center justify-between px-8 py-6 gap-4">
-            <div>
-              <p className="text-xs font-bold text-gray-500 tracking-widest mb-1 uppercase">Styling Trends</p>
-              <h3 className="font-black text-2xl text-gray-800 leading-tight mb-1">
-                STYLING TREND<br /><span className="text-primary">MUCH MORE</span>
+            <div className="flex-1 flex flex-col items-center text-center px-6 py-6">
+              <h3 className="font-black text-xl text-gray-800 leading-tight mb-3">
+                SUMMER CACTUS<br />&amp; SUCCULENTS
               </h3>
-              <p className="text-sm text-gray-500 mb-4 max-w-[180px]">
-                We are an online plant shop offering a wide range of cheap and trendy plants.
+              <p className="text-sm text-gray-500 mb-5">
+                We are an online plant shop offering a wide range of cheap and trendy plants
               </p>
-              <button className="bg-primary text-white text-xs font-bold px-5 py-2 rounded-full hover:bg-primary-dark transition-colors">
-                Find Now →
+              <button className="bg-primary text-white text-sm font-bold px-6 py-2.5 rounded-md hover:bg-primary-dark transition-colors">
+                Find More →
               </button>
             </div>
+          </div>
+
+          <div className="rounded-2xl border border-gray-100 bg-white flex items-center overflow-hidden" style={{ minHeight: 220 }}>
             <img
-              src="/images/styling_much_more.png"
+              src={StylingImg}
               alt="Styling Trend Much More"
               className="object-contain shrink-0"
-              style={{ height: 160, width: 160 }}
+              style={{ height: 200, width: 200 }}
             />
+            <div className="flex-1 flex flex-col items-center text-center px-6 py-6">
+              <h3 className="font-black text-xl text-gray-800 leading-tight mb-3">
+                STYLING TRENDS<br />&amp; MUCH MORE
+              </h3>
+              <p className="text-sm text-gray-500 mb-5">
+                We are an online plant shop offering a wide range of cheap and trendy plants
+              </p>
+              <button className="bg-primary text-white text-sm font-bold px-6 py-2.5 rounded-md hover:bg-primary-dark transition-colors">
+                Find More →
+              </button>
+            </div>
           </div>
         </div>
 

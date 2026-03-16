@@ -1,4 +1,11 @@
 import { Link } from 'react-router-dom'
+import LogoIcon from '../../assets/icons/logo.svg'
+import FacebookIcon from '../../assets/icons/facebook.svg'
+import TwitterIcon from '../../assets/icons/twitter.svg'
+import InstagramIcon from '../../assets/icons/instagram.svg'
+import LinkedinIcon from '../../assets/icons/linkedin.svg'
+import YoutubeIcon from '../../assets/icons/youtube.svg'
+import PaymentsImg from '../../assets/icons/payments.png'
 
 export default function Footer() {
   return (
@@ -7,7 +14,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-10">
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <img src="/icons/logo.svg" alt="GreenShop" width={28} height={28} />
+              <img src={LogoIcon} alt="GreenShop" width={28} height={28} />
               <span className="font-extrabold text-gray-800 uppercase tracking-wide">GreenShop</span>
             </div>
             <p className="text-sm text-gray-500 mb-1">70-80 Upper St Norwich NR2, UK</p>
@@ -15,19 +22,19 @@ export default function Footer() {
             <p className="text-sm text-gray-500">+88 (097) 171 48</p>
             <div className="flex gap-3 mt-4">
               <a href="#" className="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center hover:border-primary transition-colors">
-                <img src="/icons/facebook.svg" alt="facebook" width={13} height={13} />
+                <img src={FacebookIcon} alt="facebook" width={13} height={13} />
               </a>
               <a href="#" className="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center hover:border-primary transition-colors">
-                <img src="/icons/twitter.svg" alt="twitter" width={13} height={13} />
+                <img src={TwitterIcon} alt="twitter" width={13} height={13} />
               </a>
               <a href="#" className="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center hover:border-primary transition-colors">
-                <img src="/icons/instagram.svg" alt="instagram" width={13} height={13} />
+                <img src={InstagramIcon} alt="instagram" width={13} height={13} />
               </a>
               <a href="#" className="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center hover:border-primary transition-colors">
-                <img src="/icons/linkedin.svg" alt="linkedin" width={13} height={13} />
+                <img src={LinkedinIcon} alt="linkedin" width={13} height={13} />
               </a>
               <a href="#" className="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center hover:border-primary transition-colors">
-                <img src="/icons/youtube.svg" alt="youtube" width={13} height={13} />
+                <img src={YoutubeIcon} alt="youtube" width={13} height={13} />
               </a>
             </div>
           </div>
@@ -70,7 +77,7 @@ export default function Footer() {
           <p className="text-xs text-gray-400">© 2025 GreenShop. All Rights Reserved.</p>
           <div className="flex items-center gap-2">
             <span className="text-xs text-gray-400 font-semibold">We accept:</span>
-            <img src="/icons/payments.png" alt="PayPal Mastercard Visa" height={20} className="h-5 object-contain" />
+            <img src={PaymentsImg} alt="PayPal Mastercard Visa" height={20} className="h-5 object-contain" />
           </div>
         </div>
       </div>
